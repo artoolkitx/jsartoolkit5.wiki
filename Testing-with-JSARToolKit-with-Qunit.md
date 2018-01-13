@@ -18,7 +18,3 @@ The tests can then be run accessing `https://localhost:8085/tests/index.html`.
 <li>Firefox (Version 57.0.1 and 57.0.4) on desktop all tests work.</li>
 <li>Safari (Version 11.0.2) on desktop all tests work</li>
 </ul>
-<h2>Important: You need to use https protocol for the tests.</h2>
-<div>See startServer-https.md for a documentation how to do that on MacOS.</div>
-         
-<img id="v1" src="./img.jpg"></img>
